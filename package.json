@@ -1,0 +1,68 @@
+{
+  "name": "xhy-protable",
+  "private": false,
+  "version": "1.0.0",
+  "description": "A Vue 3 based table component library with Element Plus integration",
+  "keywords": [
+    "vue3",
+    "vite",
+    "typescript",
+    "table",
+    "component",
+    "element-plus",
+    "pinia"
+  ],
+  "author": "fury-lee",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "import": "./dist/index.es.js",
+      "require": "./dist/index.umd.js",
+      "types": "./dist/types/index.d.ts"
+    },
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.umd.js",
+  "module": "./dist/index.es.js",
+  "types": "./dist/types/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit --skipLibCheck && vite build",
+    "preview": "vite preview",
+    "type:check": "vue-tsc --noEmit --skipLibCheck --incremental --pretty false"
+  },
+  "peerDependencies": {
+    "@element-plus/icons-vue": ">=2.3.0",
+    "element-plus": ">=2.5.0",
+    "pinia": ">=3.0.3",
+    "vue": ">=3.3.0"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^5.2.1",
+    "@element-plus/icons-vue": "^2.3.2",
+    "@types/node": "^24.3.0",
+    "@types/sortablejs": "^1.15.8",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "element-plus": "^2.11.1",
+    "eslint": "^9.34.0",
+    "husky": "^9.1.7",
+    "pinia": "^3.0.3",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.4",
+    "vite-plugin-dts": "^4.5.4",
+    "vue": "^3.5.20",
+    "vue-tsc": "^3.0.6"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=7.0.0"
+  },
+  "sideEffects": false,
+  "dependencies": {
+    "sortablejs": "^1.15.6"
+  }
+}

@@ -1,0 +1,6 @@
+echo -e "\033[34mhusky Running pre-commit hook...\033[0m"
+start_time=$(date +%s)
+pnpm type:check
+end_time=$(date +%s)
+duration=$((end_time - start_time))
+echo -e "\033[32mPre-commit hook completed in ${duration} seconds\033[0m"
